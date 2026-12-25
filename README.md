@@ -41,6 +41,8 @@ Layer names were useless, but **line weight** was not. The drawer had used diffe
 Wall lengths are approximate. See Limitations.
 
 ![Wall thickness distribution](images/wall_thickness_distribution.png)
+![Column layout per floor](images/column_layout.png)
+*Column positions on each floor (metres). The ground floor carries the densest grid.*
 
 ### What the data shows
 
